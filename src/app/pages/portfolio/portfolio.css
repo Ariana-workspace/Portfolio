@@ -25,9 +25,9 @@ a {
     display: flex;
     flex-wrap: wrap;
     background: 
-  radial-gradient(ellipse 100vh 300vh at 40% 45%, #0c2d745c, transparent 100%),
-  radial-gradient(ellipse 100vh 300vh  at 70% 45%, #7679166b, transparent 100%),
-  radial-gradient(ellipse 70vh 50vh  at 0% 0%, #0b65c07d, transparent 100%),
+  radial-gradient(ellipse 100vh 300vh at 40% 45%, #52003b5c, transparent 100%),
+  radial-gradient(ellipse 100vh 300vh  at 70% 45%, #3f79166b, transparent 100%),
+  radial-gradient(ellipse 70vh 50vh  at 0% 0%, #c00b6c58, transparent 100%),
   #000000;
   background-size:
     200% 200%,
@@ -66,6 +66,7 @@ a {
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+  color: #be115f; 
 }
 /* ─── NIEVE ──────────────────────────────────── */
 .snow-container {
@@ -122,16 +123,16 @@ a {
   display:flex;
   flex-wrap: wrap;
   position:relative;
-  background-color: #DDE33F;
+  background-color: #abe426;
   margin-left: 12vh;
   
 }
 .a a{
-  background-color: #E6F0FD;
+  background-color: #ffffff;
  /* #8dbeec; */
 } 
 .b a{  
-  background-color: #2E7CE9;
+  background-color: #F73987;
 /* #165bbb; */
 }
 .button:hover{
@@ -273,24 +274,24 @@ a{
     
 }
 .download{
-    background:linear-gradient(90deg, #85b3f331 20%, rgba(0, 0, 0, 0.654)  100%);
-    border: 2px solid #2E7CE9;
+    background:linear-gradient(90deg, #f385a631 20%, rgba(0, 0, 0, 0.654)  100%);
+    border: 2px solid #e92e98;
     color: #ffffff;
 }
 .text-gradient {
-  background: linear-gradient(90deg, #ffffff, #2575fc);
+  background: linear-gradient(90deg, #ffffff, #fc2589);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   font-size: 28px;
 }
 .download:hover{
-    background-color: #2e7ce97c; 
+    background-color: #551537; 
     color: #accfff;
 }
 .github{
     border: none;
-    background-color: #DDE33F; 
+    background-color: #8CE351; 
     color:black;
 }
 .photo{
@@ -325,14 +326,14 @@ a{
     width: 688px;
     height: 142px;
     display: flex;
-    background-color: #2E7CE9;
+    background-color: #e92e92;
     color: black;
     border-radius: 100px;
     align-items: center;
     justify-content: center;
     margin: 0 auto;
     font-weight: 600;
-    box-shadow: 0px 4px 10px 12px rgba(111, 151, 211, 0.143);
+    box-shadow: 0px 4px 10px 12px rgba(211, 111, 168, 0.143);
     transition-duration: .3s;
 }
 .skills-text:hover{
@@ -370,19 +371,19 @@ a{
 }
 .habilidad:nth-of-type(1){
   background:
-  linear-gradient(-45deg, #4278d450 20%, #000 90%);
+  linear-gradient(-45deg, #d4429c50 20%, #000 90%);
 }
 .habilidad:nth-of-type(2){
   background:
-  linear-gradient( 135deg, #4278d450 20%, #000 90%);
+  linear-gradient( 135deg, #d4429c50 20%, #000 90%);
 }
 .habilidad:nth-of-type(3){
   background:
-  linear-gradient(135deg, #4278d450 20%, #000000 90%), #00000093;
+  linear-gradient(135deg, #d4429c50 20%, #000000 90%), #00000093;
 }
 .habilidad:nth-of-type(4){
   background:
-  linear-gradient(-45deg, #4278d450 20%, #000 90%), #00000093;
+  linear-gradient(-45deg, #d4429c50 20%, #000 90%), #00000093;
 }
 .img{
     width: 100px;
@@ -431,7 +432,7 @@ a{
 } 
 .code {
   border: none;
-  background: #2575fc;
+  background: #abe426;
   border-radius: .3em;
   padding: .2em .6em;
   margin-top: 2vh;
@@ -440,22 +441,22 @@ a{
     font-weight: 800;
     font-family: "Barlow Semi Condensed", sans-serif;
     font-size: 1.2rem;
-    color:#0b3681;
+    color:#516d0f;
 }
 .go{
     border: none;
-    background-color: #DDE33F;
+    background-color: #F73987;
     border-radius: 5px;
     padding: .2em .6em;
     margin-left: 5vh;
-    color:#7b7f17;
+    color:#7f1746;
     margin-top: 2vh;
 }
 .go a{
     font-weight: 800;
     font-family: "Barlow Semi Condensed", sans-serif;
     font-size: 1.2rem;
-    color:#7b7f17;
+    color:#7f1746;
 }
 .botones{
     width: 100%;
@@ -509,14 +510,14 @@ a{
     width: 688px;
     height: 142px;
     display: flex;
-    background-color: #E6F0FD;
+    background-color: #9cda14;
     color: black;
     border-radius: 100px;
     align-items: center;
     justify-content: center;
     margin: 0 auto;
     font-weight: 600;
-    box-shadow: 0px 4px 10px 12px rgba(111, 151, 211, 0.143);
+    box-shadow: 0px 4px 10px 12px rgba(166, 211, 111, 0.143);
     transition-duration: .3s;
     font-family: "Barlow Semi Condensed", sans-serif;
     
@@ -599,7 +600,7 @@ a{
     height: 10vh;
     margin: auto 0;
     border-radius: 100%;
-    background-color: #153855;
+    background-color: #551537;
     transition-duration: 0.3s;
 }
 .up:hover{
@@ -613,7 +614,7 @@ a{
     width: 10vh;
     height: 10vh;
     border-radius: 100%;
-    background-color: #152055;
+    background-color: #375515;
     transition-duration: 0.3s;
 }
 .up-3{
@@ -623,7 +624,7 @@ a{
     width: 10vh;
     height: 10vh;
     border-radius: 100%;
-    background-color: #dde33f5f;
+    background-color: #e33f915f;
     transition-duration: 0.3s;
 }
 .container-form-contact{
@@ -655,7 +656,7 @@ a{
 }
 .container-form-contact button{
     border: none;
-    background-color: #DDE33F; 
+    background-color: #8CE351; 
     color:black;
     width: 20%;
     margin-top: 2vh;
@@ -768,7 +769,6 @@ a{
     padding:0vh; 
 }
 .go{
-    background-color: #DDE33F;
     width: 10%;
     border-radius: 10px;
     padding: 0vh;
@@ -1034,7 +1034,7 @@ about-text{
     font-weight: 800;
     font-family: "Barlow Semi Condensed", sans-serif;
     font-size: 1rem;
-    color:#0b3681;
+    color: #be115f; 
 }
 .go{
     border: none;
@@ -1086,7 +1086,7 @@ about-text{
     width: 80%;
     margin: 10vh auto; 
     letter-spacing: 4px;
-    color: #22669D; 
+    color: #be115f; 
     text-align: center
 }
 .cont-contact1{
@@ -1249,7 +1249,7 @@ about-text{
     font-weight: 800;
     font-family: "Barlow Semi Condensed", sans-serif;
     font-size: 1rem;
-    color:#0b3681;
+    color:#be115f;
 }
 .go{
     border: none;
