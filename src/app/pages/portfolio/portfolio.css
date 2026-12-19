@@ -310,6 +310,7 @@ a{
     object-fit: cover;
 }
 .btn-title{
+    color: #000;
     font-size: 64px;
 }
 .skills{
@@ -355,9 +356,11 @@ a{
     flex-wrap: wrap;
     justify-content: space-between;
     margin-top: 8vh;
+    
 }
 .habilidad{
     width: 585px;
+    color: white;
     height: 567px;
     display: flex;
     flex-wrap: wrap;
@@ -968,6 +971,7 @@ about-text{
 }
 .btn-title{
     font-size: 40px;
+    color: #000;
 }
 .about-me h4{
     font-weight: 600; 
